@@ -1,0 +1,15 @@
+.ponto{
+    width: 0px;
+    height: 0px;
+    border-bottom: 30px solid black;
+    border-left: 20px solid blue;
+    border-right: 20px solid yellow;
+    border-top: 30px solid red;
+}
+
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
